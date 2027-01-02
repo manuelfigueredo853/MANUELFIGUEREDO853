@@ -1,16 +1,33 @@
-## Hi there 👋
+¡Hola! Soy MANUEL FIGUEREDO 👋
 
-<!--
-**manuelfigueredo853/MANUELFIGUEREDO853** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+PEDAGOGO EN INFORMATICA | ENTUSIASTA DE LA IA, 
 
-Here are some ideas to get you started:
+👨‍💻 Sobre mí
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔭 Actualmente estoy trabajando en constrccion.
+
+🌱 Estoy aprendiendo desarrollo web, IA enginner.
+
+👯 Busco colaborar en proyectos de desrrollo web, ingenieria de IA.
+
+💬 Pregúntame sobre python.
+
+⚡ Dato curioso: muy curioso.
+
+🛠️ Tecnologías y Herramientas
+
+Lenguajes: python
+
+
+
+
+Frameworks y Librerías: FastAPI, Flask, HTML5, CSS3 y REST APIs.
+
+
+
+
+Herramientas y Entorno: vs code
+
+
+
+
